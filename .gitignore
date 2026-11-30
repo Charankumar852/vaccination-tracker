@@ -1,0 +1,38 @@
+target/
+node_modules/
+frontend/dist/
+src/main/resources/static/
+.idea/
+.vscode/
+*.iml
+.env
+
+# Maven / Java
+target/
+*.class
+
+# Node / React
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Generated frontend resources
+src/main/resources/static/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
